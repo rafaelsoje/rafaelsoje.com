@@ -98,7 +98,7 @@ export default async function BlogPostPage({ params }: Props) {
       />
 
       <main className="flex-1 py-10 sm:py-16">
-        <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <article className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Breadcrumbs */}
           <nav
             aria-label="Breadcrumb"
